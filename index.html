@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sanchit Agarwal is a Software Developer and final-year B.Tech CSE (Data Science) student building MERN, AI, and machine-learning projects."
+    />
+    <meta name="author" content="Sanchit Agarwal" />
+    <meta name="theme-color" content="#2563EB" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sanchit Agarwal | Software Developer" />
+    <meta
+      property="og:description"
+      content="Full-stack developer portfolio featuring MERN, AI, and machine-learning projects."
+    />
+    <meta property="og:image" content="/profile-photo.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <script>
+      (() => {
+        let theme
+        try {
+          theme = localStorage.getItem('portfolio-theme')
+        } catch (error) {
+          console.warn('Unable to read the saved theme preference.', error)
+        }
+
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = 'light'
+        }
+
+        document.documentElement.dataset.theme = theme
+        document.documentElement.style.colorScheme = theme
+      })()
+    </script>
+    <title>Sanchit Agarwal | Portfolio</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

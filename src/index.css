@@ -1,0 +1,280 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --portfolio-background: #FFFFFF;
+  --portfolio-secondary: #FFFFFF;
+  --portfolio-surface: #FFFFFF;
+  --portfolio-surface-raised: var(--portfolio-secondary);
+  --portfolio-text: #0A0A0A;
+  --portfolio-muted: #52525B;
+  --portfolio-line: #D4D4D8;
+  --portfolio-accent: #2563EB;
+  --portfolio-accent-cool: #1D4ED8;
+  --portfolio-button-text: #FFFFFF;
+  --portfolio-error: #BE123C;
+  --portfolio-subtle: #EAF2FF;
+  --portfolio-card-shadow: 0 14px 36px -30px rgb(0 0 0 / 22%);
+  --portfolio-card-shadow-hover: 0 20px 38px -28px rgb(37 99 235 / 30%);
+  --portfolio-font: Inter, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+
+  font-family: var(--portfolio-font);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --portfolio-background: #151923;
+  --portfolio-secondary: #1A2030;
+  --portfolio-surface: #202A3A;
+  --portfolio-surface-raised: #28364B;
+  --portfolio-text: #F5F7FB;
+  --portfolio-muted: #B5BFCE;
+  --portfolio-line: #39475C;
+  --portfolio-accent: #4F8CFF;
+  --portfolio-accent-cool: #83B5FF;
+  --portfolio-button-text: #FFFFFF;
+  --portfolio-error: #FDA4AF;
+  --portfolio-subtle: #263A58;
+  --portfolio-card-shadow: 0 14px 36px -30px rgb(0 0 0 / 70%);
+  --portfolio-card-shadow-hover: 0 20px 38px -28px rgb(79 140 255 / 45%);
+}
+
+:root[data-theme="dark"] img[data-icon="Express"] {
+  filter: invert(1);
+}
+
+:root:not([data-theme="dark"]) img[data-social-icon="GitHub"],
+:root:not([data-theme="dark"]) img[data-icon="GitHub"],
+:root:not([data-theme="dark"]) img[data-social-icon="X"] {
+  filter: invert(1);
+}
+
+@theme inline {
+  --color-background: var(--portfolio-background);
+  --color-secondary: var(--portfolio-secondary);
+  --color-surface: var(--portfolio-surface);
+  --color-surface-raised: var(--portfolio-surface-raised);
+  --color-foreground: var(--portfolio-text);
+  --color-muted: var(--portfolio-muted);
+  --color-line: var(--portfolio-line);
+  --color-accent: var(--portfolio-accent);
+  --color-accent-cool: var(--portfolio-accent-cool);
+  --color-button: var(--portfolio-button-text);
+  --color-error: var(--portfolio-error);
+  --color-subtle: var(--portfolio-subtle);
+  --font-sans: var(--portfolio-font);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--portfolio-background);
+  color: var(--portfolio-text);
+}
+
+#home {
+  background-image:
+    radial-gradient(
+      ellipse at 82% 34%,
+      color-mix(in srgb, var(--portfolio-accent) 13%, transparent),
+      transparent 48%
+    ),
+    linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--portfolio-subtle) 28%, var(--portfolio-background)),
+      var(--portfolio-background) 68%
+    );
+}
+
+::selection {
+  background: color-mix(in srgb, var(--portfolio-accent) 32%, transparent);
+  color: var(--portfolio-text);
+}
+
+:focus-visible {
+  outline: 2px solid var(--portfolio-accent-cool);
+  outline-offset: 4px;
+}
+
+html,
+body,
+body * {
+  transition:
+    background-color 240ms ease,
+    background-image 240ms ease,
+    border-color 240ms ease,
+    box-shadow 240ms ease,
+    color 240ms ease,
+    fill 240ms ease,
+    stroke 240ms ease;
+}
+
+.portfolio-card {
+  border: 1px solid var(--portfolio-line);
+  border-radius: 1.25rem;
+  background-color: var(--portfolio-surface);
+  box-shadow: var(--portfolio-card-shadow);
+}
+
+.portfolio-card--interactive {
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    background-color 220ms ease;
+}
+
+@media (hover: hover) {
+  .portfolio-card--interactive:hover {
+    transform: translateY(-2px) scale(1.005);
+    border-color: var(--portfolio-accent);
+    box-shadow: var(--portfolio-card-shadow-hover);
+  }
+}
+
+.hero-intro.scroll-reveal--visible > * {
+  animation: hero-intro-enter 520ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+}
+
+.hero-intro.scroll-reveal--visible > *:nth-child(2) {
+  animation-delay: 70ms;
+}
+
+.hero-intro.scroll-reveal--visible > *:nth-child(3) {
+  animation-delay: 130ms;
+}
+
+.hero-intro.scroll-reveal--visible > *:nth-child(4) {
+  animation-delay: 190ms;
+}
+
+.hero-intro.scroll-reveal--visible > *:nth-child(5) {
+  animation-delay: 250ms;
+}
+
+.hero-intro.scroll-reveal--visible > *:nth-child(6) {
+  animation-delay: 320ms;
+}
+
+.project-card-enter {
+  animation: project-card-enter 340ms ease both;
+}
+
+.project-card-details {
+  animation: project-details-enter 320ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+  animation-delay: 50ms;
+}
+
+.hero-float {
+  animation: hero-float 12s ease-in-out infinite;
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(0.75rem);
+  transition:
+    opacity 480ms cubic-bezier(0.2, 0.65, 0.3, 1),
+    transform 480ms cubic-bezier(0.2, 0.65, 0.3, 1);
+  transition-delay: var(--scroll-reveal-delay, 0ms);
+}
+
+.scroll-reveal--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes hero-intro-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.6rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes project-card-enter {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes project-details-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.contact-field {
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.contact-field:focus {
+  box-shadow: 0 0 0 3px
+    color-mix(in srgb, var(--portfolio-accent) 18%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-intro > *,
+  .hero-float,
+  .project-card-enter,
+  .project-card-details {
+    animation: none;
+  }
+
+  .portfolio-card--interactive:hover {
+    transform: none;
+  }
+}

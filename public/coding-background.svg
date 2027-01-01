@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="editor" x1="28" y1="24" x2="486" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A5F"/>
+      <stop offset="1" stop-color="#142744"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="22" width="476" height="468" rx="24" fill="url(#editor)" stroke="#83B5FF" stroke-opacity=".62" stroke-width="3"/>
+  <path d="M18 76h476" stroke="#83B5FF" stroke-opacity=".34" stroke-width="2"/>
+  <circle cx="43" cy="49" r="6" fill="#FF6B6B"/>
+  <circle cx="63" cy="49" r="6" fill="#FFD166"/>
+  <circle cx="83" cy="49" r="6" fill="#5DD39E"/>
+  <rect x="126" y="36" width="115" height="28" rx="8" fill="#294263"/>
+  <path d="m140 45 5 5-5 5m9-10-5 10" stroke="#83B5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M158 50h62" stroke="#D7E6FA" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M18 76h78v414H18Z" fill="#101A2C" fill-opacity=".7"/>
+  <path d="M96 76v414" stroke="#83B5FF" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M38 108h38m-38 24h30m-30 24h40m-40 24h28m-28 24h36m-36 24h26m-26 24h39m-39 24h30m-30 24h43m-43 16h33m-33 16h46m-46 16h29m-29 16h39" stroke="#8CA3C1" stroke-opacity=".72" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="34" cy="109" r="4" fill="#70B7FF"/>
+  <circle cx="34" cy="157" r="4" fill="#F2A7D8"/>
+  <circle cx="34" cy="205" r="4" fill="#FFD166"/>
+  <path d="M39 284h14m-14 32h20m-20 32h12" stroke="#70B7FF" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M124 112h54m-54 20h87m-87 20h65m-65 20h106m-106 20h72m-72 20h94m-94 20h61m-61 20h117m-117 20h77m-77 20h102" stroke="#70B7FF" stroke-opacity=".85" stroke-width="5" stroke-linecap="round"/>
+  <path d="M191 112h28m11 20h47m-58 20h32m11 20h31m-15 20h50m-46 20h30m-16 20h51m-75 20h26m13 20h50m-88 20h29" stroke="#F2A7D8" stroke-opacity=".88" stroke-width="5" stroke-linecap="round"/>
+  <path d="M238 112h32m-21 40h28m53 20h36m-77 40h32m44 20h48m-105 20h38m-16 20h27m-71 40h46" stroke="#FFD166" stroke-opacity=".88" stroke-width="5" stroke-linecap="round"/>
+  <path d="M404 108h58m-58 14h42m-42 14h51m-51 14h33m-33 14h54m-54 14h42m-42 14h50m-50 14h31m-31 14h55m-55 14h40m-40 14h54m-54 14h34m-34 14h47m-47 14h39m-39 14h54m-54 14h32" stroke="#83B5FF" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+  <path d="M408 252h18m-18 28h27m-27 28h16m-16 28h22" stroke="#F2A7D8" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M96 377h398" stroke="#83B5FF" stroke-opacity=".34" stroke-width="2"/>
+  <path d="M124 402h48m-48 18h82m-82 18h61m-61 18h103" stroke="#5DD39E" stroke-opacity=".82" stroke-width="5" stroke-linecap="round"/>
+  <path d="M184 402h31m-7 18h39m-34 18h28" stroke="#70B7FF" stroke-opacity=".82" stroke-width="5" stroke-linecap="round"/>
+  <path d="M389 410h68m-68 18h45m-45 18h59" stroke="#8CA3C1" stroke-opacity=".42" stroke-width="4" stroke-linecap="round"/>
+</svg>
